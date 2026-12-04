@@ -2,10 +2,8 @@ name: Daily Market Import
 
 on:
   schedule:
-    - cron: "38 6 * * 1-5"   # 北京时间周二~周六 06:37
-      timezone: "Asia/Shanghai"
-    - cron: "08 7 * * 1-5"   # 北京时间周二~周六 07:08
-      timezone: "Asia/Shanghai"
+    - cron: "43 22 * * 1-5"   # 北京时间周二~周六 06:43
+    - cron: "08 23 * * 1-5"   # 北京时间周二~周六 07:08
 
   workflow_dispatch:
 
